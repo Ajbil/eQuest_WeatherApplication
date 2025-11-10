@@ -1,0 +1,135 @@
+/* ==== GLOBAL STYLES ==== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #c3d9ff, #e8f0ff);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #222;
+}
+
+/* ==== CONTAINER ==== */
+.container {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  padding: 2rem 2rem 2.5rem;
+  text-align: center;
+}
+
+/* ==== TITLE ==== */
+h1 {
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+  color: #111;
+  letter-spacing: 0.5px;
+}
+
+/* ==== SEARCH BAR ==== */
+.search {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  gap: 0.6rem;
+}
+
+.search input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border-radius: 30px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.search input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 6px rgba(0, 123, 255, 0.3);
+}
+
+.search button {
+  background: #007bff;
+  border: none;
+  color: white;
+  padding: 0.75rem 1.3rem;
+  border-radius: 30px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.search button:hover {
+  background: #006ae0;
+}
+
+/* ==== CARD ==== */
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* ==== WEATHER INFO ==== */
+.temp {
+  font-size: 3.5rem;
+  font-weight: 600;
+  margin: 0.8rem 0;
+  color: #111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+.meta {
+  font-size: 1rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* ==== STATUS MESSAGES ==== */
+.error {
+  color: #ff3333;
+  font-weight: 500;
+  margin-top: 1rem;
+}
+
+.info {
+  color: #555;
+  margin-top: 1rem;
+}
+
+/* ==== WEATHER ICON ==== */
+.weather-icon {
+  width: 60px;
+  height: 60px;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 600px) {
+  .container {
+    margin: 1rem;
+    padding: 1.5rem;
+  }
+
+  .temp {
+    font-size: 3rem;
+  }
+}
